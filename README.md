@@ -7,7 +7,7 @@
 🎯 **Helping professionals & students master DevOps tools, cloud technologies, and industry best practices**  
 
 ![Adarsh](https://img.shields.io/badge/🧑‍🏫%20About%20Me-00C9FF?style=for-the-badge&logoColor=white&labelColor=92FE9D)
-- 📚 **DevOps Trainer** with **9+ years of teaching experience** in IT & software development.  
+- 📚 **DevOps Trainer** with **11+ years of teaching experience** in IT & software development.  
 - 🛠️ Expert in **CI/CD, AWS, Kubernetes, Docker, Terraform, Jenkins, Git, Ansible, Linux** and more.  
 - 💡 Passionate about simplifying complex concepts and making learning engaging & practical.  
 - 🎓 Trained **1000+ learners** across corporate batches, colleges, and online platforms.  
