@@ -28,7 +28,7 @@
 ![Adarsh](https://img.shields.io/badge/🌌%20The%20Universe%20I%20Teach-00C9FF?style=for-the-badge&logoColor=white&labelColor=92FE9D)
 
 <div align="center">
-<img src="./assets/orbit.svg" alt="Orbiting DevOps tools" width="720"/>
+<img src="./orbit.svg" alt="Orbiting DevOps tools" width="720"/>
 </div>
 
 ![Adarsh](https://img.shields.io/badge/🚀%20What%20I%20Offer-00C9FF?style=for-the-badge&logoColor=white&labelColor=92FE9D)
