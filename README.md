@@ -25,6 +25,12 @@
 | **Version Control** | Git, GitHub, GitLab |
 | **OS & Monitoring** | Linux, Prometheus, Grafana |
 
+![Adarsh](https://img.shields.io/badge/🌌%20The%20Universe%20I%20Teach-00C9FF?style=for-the-badge&logoColor=white&labelColor=92FE9D)
+
+<div align="center">
+<img src="./assets/orbit.svg" alt="Orbiting DevOps tools" width="720"/>
+</div>
+
 ![Adarsh](https://img.shields.io/badge/🚀%20What%20I%20Offer-00C9FF?style=for-the-badge&logoColor=white&labelColor=92FE9D)
 - **Corporate Training** – Custom DevOps workshops for teams.  
 - **1:1 Mentoring** – Personalized guidance for career switchers and freshers.  
@@ -48,6 +54,4 @@
 devopstraininghub@gmail.com
 
 ![Quote](https://img.shields.io/badge/💬%20Teaching%20is%20not%20just%20about%20sharing%20knowledge%20—%20it's%20about%20inspiring%20curiosity%20and%20building%20confidence.-1E90FF?style=for-the-badge&logo=sparkles&logoColor=white&labelColor=0A1172)
-
-
 
